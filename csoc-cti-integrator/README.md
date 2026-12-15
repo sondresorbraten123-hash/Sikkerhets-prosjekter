@@ -2,7 +2,7 @@
 
 ## Bakgrunn og formål
 
-Prosjektet ble oprettet hovedsaklig som del av en jobbsøknad for å vise dedikasjon og forståelse.
+jeg startet på dette prosjektet for å bygge forståelse for systemer som blir brukt i SOC og for å bygge kompetanse rundt riktig bruk.
 
 Dette prosjektet simulerer en analyse av brannmurtrafikk, ved å ta inn informasjon fra en kilde som sporer malware og banktrojanerer, programmet er ment å ta inn loggen for å se på de og korrelere mot informasjonen den får fra kilden.
 
