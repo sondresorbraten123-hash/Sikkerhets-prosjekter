@@ -2,8 +2,6 @@
 
 ## Bakgrunn og formål
 
-Prosjektet ble oprettet hovedsaklig som del av en jobbsøknad for å vise dedikasjon og forståelse.
-
 I et Security Operations Center (SOC) genereres det enorme mengder ustrukturerte logger. For å kunne oppdage angrep (som brute-force eller uautorisert tilgang) må rådata vaskes og struktureres.
 
 Dette prosjektet simulerer en mini-SIEM datapipeline som leser rå autentiserings- og systemlogger, trekker ut sikkerhetshendelser ved hjelp av Regex, og lagrer dem i en lokal SQLite-database for videre analyse.
